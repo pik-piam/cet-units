@@ -1,7 +1,7 @@
 [![DOI](https://zenodo.org/badge/1019168167.svg)](https://doi.org/10.5281/zenodo.18166469)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.md)
-[![Documentation Status](https://img.shields.io/badge/docs-online-blue)](https://philippverpoort.github.io/cet-units/latest/)
-[![CI](https://github.com/PhilippVerpoort/cet-units/actions/workflows/ci.yml/badge.svg)](https://github.com/PhilippVerpoort/cet-units/actions/workflows/ci.yml)
+[![Documentation Status](https://img.shields.io/badge/docs-online-blue)](https://pik-piam.github.io/cet-units/latest/)
+[![CI](https://github.com/pik-piam/cet-units/actions/workflows/ci.yml/badge.svg)](https://github.com/pik-piam/cet-units/actions/workflows/ci.yml)
 [![Code style: Ruff](https://img.shields.io/badge/Code%20Style-Ruff-109cf5?logo=ruff&logoColor=white)](https://github.com/astral-sh/ruff)
 ![Python versions](https://img.shields.io/badge/python-3.11%20%7C%203.12-blue)
 
@@ -16,13 +16,13 @@ CET Units stands for **Climate and Energy Transition Units**. It is a Python pac
 You can install CET Units via `pip` directly from GitHub:
 
 ```bash
-pip install git+https://github.com/PhilippVerpoort/cet-units.git
+pip install git+https://github.com/pik-piam/cet-units.git
 ````
 
 Or clone and install locally:
 
 ```bash
-git clone https://github.com/PhilippVerpoort/cet-units.git
+git clone https://github.com/pik-piam/cet-units.git
 cd cet-units
 pip install .
 ```
@@ -96,4 +96,4 @@ This project is licensed under the [MIT Licence](LICENSE).
 
 ## Documentation
 
-Full documentation is available on [GitHub Pages](https://philippverpoort.github.io/cet-units/).
+Full documentation is available on [GitHub Pages](https://pik-piam.github.io/cet-units/).
